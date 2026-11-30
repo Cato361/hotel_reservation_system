@@ -1,4 +1,3 @@
-
 """Main module: text menu for the hotel reservation system."""
 
 from room import Room

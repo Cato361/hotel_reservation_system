@@ -59,7 +59,6 @@ class HotelSystem:
         if nights < 1:
             raise ValueError("Number of nights must be at least 1.")
 
-
         guest = self.find_guest(guest_id)
         room = self.find_room(room_number)
 
@@ -104,8 +103,8 @@ class HotelSystem:
 
     def load_from_file(self):
         """Load all rooms, guests and reservations from the JSON file.
-        If the file does not exist, stays empty.
-        """
+        If the file does not exist, stays empty."""
+
         try:
             with open(self.data_file, "r") as file:
                 data = json.load(file)
