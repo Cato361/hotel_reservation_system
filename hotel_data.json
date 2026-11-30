@@ -1,0 +1,40 @@
+{
+    "rooms": [
+        {
+            "room_number": 1,
+            "room_type": "single",
+            "price_per_night": 80.0,
+            "is_available": true
+        },
+        {
+            "room_number": 2,
+            "room_type": "double",
+            "price_per_night": 100.0,
+            "is_available": true
+        },
+        {
+            "room_number": 3,
+            "room_type": "double",
+            "price_per_night": 100.0,
+            "is_available": true
+        }
+    ],
+    "guests": [
+        {
+            "guest_id": 1,
+            "full_name": "Cagatay Kocak",
+            "phone": "+49 1795286973",
+            "email": "cagataykck.f@gmail.com"
+        }
+    ],
+    "reservations": [
+        {
+            "reservation_id": 1,
+            "guest_id": 1,
+            "room_number": 1,
+            "nights": 2,
+            "total_price": 160.0,
+            "status": "cancelled"
+        }
+    ]
+}
